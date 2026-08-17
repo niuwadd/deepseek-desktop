@@ -1,0 +1,10 @@
+# Desktop-app patch overlay, applied via `dsh web --patch` at runtime.
+# Opt-in self-referential Cordis tools (natural-language plugin authoring) plus
+# the desktop-notify plugin that signals turn completion to the Tauri shell.
+- insert:
+    - id: cordis-host-runner
+      name: '@deepseek-ai/dsh-cordis-host-runner'
+    - id: tool-cordis
+      name: '@deepseek-ai/dsh-tool-cordis'
+    - id: desktop-notify
+      name: 'dsh-desktop-notify'
